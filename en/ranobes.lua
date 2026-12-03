@@ -27,7 +27,7 @@ name     = "Ranobes"
 version  = "1.1.2"
 baseUrl  = "https://ranobes.net"
 language = "en"
-icon     = "https://raw.githubusercontent.com/HnDK0/external-sources/refs/heads/v2/icons/ranobes.png"
+icon     = "https://raw.githubusercontent.com/AhmadNaruto/novelx-sources/refs/heads/refactor/improve-extensions-phase1/icons/ranobes.png"
 
 -- Marcadores del "Security check" propio del sitio (la app los usa para activar su verificación en WebView)
 cf_options = {
