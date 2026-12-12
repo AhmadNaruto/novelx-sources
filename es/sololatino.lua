@@ -34,7 +34,7 @@ version      = "1.0.1"
 baseUrl      = "https://sololatino.net"
 language     = "es"
 content_type = "video"
-icon         = "https://raw.githubusercontent.com/HnDK0/external-sources/refs/heads/v2/icons/sololatino.png"
+icon         = "https://raw.githubusercontent.com/AhmadNaruto/novelx-sources/refs/heads/refactor/improve-extensions-phase1/icons/sololatino.png"
 search_filters = true
 
 local PAGE_TIMEOUT  = 15000

@@ -11,7 +11,7 @@ name        = "AnimeVost"
 version     = "1.0.0"
 baseUrl     = "https://animevost.org"
 language    = "ru"
-icon        = "https://raw.githubusercontent.com/HnDK0/external-sources/refs/heads/v2/icons/animevost.png"
+icon        = "https://raw.githubusercontent.com/AhmadNaruto/novelx-sources/refs/heads/refactor/improve-extensions-phase1/icons/animevost.png"
 
 -- ── GUARD: старые сборки без require_lib/либ ──
 -- Top-level обязан загрузиться без новых API (иначе плагин молча исчезает из
